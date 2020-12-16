@@ -1,0 +1,4 @@
+| # | Brand | Device | Device name | Protocol | Firmware | Room | Purchased on | Purchased from | Price |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | List all *new or modified* files | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2 | Show file differences that **haven't been** staged | --- | --- | --- | --- | --- | --- | --- | --- |
