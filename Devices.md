@@ -56,7 +56,7 @@
 | 05 | Ikea | LED1650R5 | LED Spotlight GU10 | SL26 | Zigbee | Yes | € 6,99 | No |
 | 06 | Ikea | LED1650R5 | LED Spotlight GU10 | SL27 | Zigbee | Yes | € 6,99 | No |
 # Bathroom upstairs
-# Home gyn
+# Home gym
 # Toilet downstairs
 | # | Brand | Model | Device | Device name | Protocol | Purchased | Price | Labeled | 
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
