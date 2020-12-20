@@ -11,6 +11,12 @@
 | 08 | Ikea | LED1650R5 | LED Spotlight GU10 | SL08 | Zigbee | Yes | € 6,99 | No |
 | 09 | Ikea | LED1650R5 | LED Spotlight GU10 | SL09 | Zigbee | Yes | € 6,99 | No |
 | 10 | Ikea | LED1650R5 | LED Spotlight GU10 | SL10 | Zigbee | Yes | € 6,99 | No |
+| 11 | Zemismart | ZM25TQ | Tuya Tobular Motor | TM01 | Zigbee | Yes | € 35,- | No |
+| 12 | Zemismart | ZM25TQ | Tuya Tobular Motor | TM02 | Zigbee | Yes | € 35,- | No |
+| 13 | Zemismart | ZM25TQ | Tuya Tobular Motor | TM03 | Zigbee | Yes | € 35,- | No |
+| 14 | Zemismart | ZM25TQ | Tuya Tobular Motor | TM04 | Zigbee | Yes | € 35,- | No |
+| 15 | Zemismart | ZM25TQ | Tuya Tobular Motor | TM05 | Zigbee | Yes | € 35,- | No |
+| 16 | Zemismart | ZM25TQ | Tuya Tobular Motor | TM06 | Zigbee | Yes | € 35,- | No |
 # Kitchen
 # Hallway downstairs
 | # | Brand | Model | Device | Device name | Protocol | Purchased | Price | Labeled | 
@@ -35,6 +41,8 @@
 | 01 | Ikea | LED1837R5 | LED Spotlight GU10 | SL19 | Zigbee | Yes | € 6,99 | No |
 | 02 | Ikea | LED1837R5 | LED Spotlight GU10 | SL20 | Zigbee | Yes | € 6,99 | No |
 | 03 | Ikea | LED1837R5 | LED Spotlight GU10 | SL21 | Zigbee | Yes | € 6,99 | No |
+| 04 | Ikea | LED1837R5 | LED Spotlight GU10 | SL21 | Zigbee | Yes | € 6,99 | No |
+
 # Bathroom downstairs
 | # | Brand | Model | Device | Device name | Protocol | Purchased | Price | Labeled | 
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
