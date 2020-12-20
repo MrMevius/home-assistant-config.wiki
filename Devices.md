@@ -72,7 +72,7 @@
 | 00 | AQara| ? | Air, thermo & humiditymeter | TM05 | Zigbee | Yes | € 9,- | No |
 | 00 | AQara| ? | Air, thermo & humiditymeter | TM06 | Zigbee | Yes | € 9,- | No |
 | 00 | AQara| ? | Air, thermo & humiditymeter | TM07 | Zigbee | Yes | € 9,- | No |
-| 00 | Roborock | S5 Max | Vacuum & mop robot | TM07 | Zigbee | Yes | € 333,- | No |
+| 00 | Roborock | S5 Max | Vacuum & mop robot | VC01 | Zigbee | Yes | € 333,- | No |
 | 00 | Tuya | HY368 | Radiator Actuator | RA01 | Zigbee | Yes | € 25,- | No |
 | 00 | Tuya | HY368 | Radiator Actuator | RA02 | Zigbee | Yes | € 25,- | No |
 | 00 | Tuya | HY368 | Radiator Actuator | RA03 | Zigbee | Yes | € 25,- | No |
