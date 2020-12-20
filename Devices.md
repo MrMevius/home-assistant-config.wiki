@@ -82,6 +82,7 @@
 # Infrastructure
 | # | Brand | Model | Device | Device name | Protocol | Purchased | Price | Labeled | 
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
+| 00 | Raspberri Pi | 4B 4GB | Development boar | t.b.a. | USB & WiFi| Yes | € 60,- | No |
 | 00 | ? | Z-0002 | CC2530+CC2591 | t.b.a. | Zigbee | Yes | € 10,- | No |
 | 00 | ? | CC2531 | Zigbee to USB | t.b.a. | Zigbee | Yes | € 5,- | No |
 | 00 | ? | CC2530 | Development board | t.b.a. | Zigbee | Yes | € 5,- | No |
