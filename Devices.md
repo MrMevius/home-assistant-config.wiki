@@ -68,10 +68,10 @@
 | 00 | XIAOMI | CGG1 | Thermo & Hygrometer | TM01 | Bluetooth | Yes | € 15,- | No |
 | 00 | XIAOMI | CGG1 | Thermo & Hygrometer | TM02 | Bluetooth | Yes | € 15,- | No |
 | 00 | XIAOMI | CGG1 | Thermo & Hygrometer | TM03 | Bluetooth | Yes | € 15,- | No |
-| 00 | AQara| ? | Air, thermo & humiditymeter | TM04 | Zigbee | Yes | € 9,- | No |
-| 00 | AQara| ? | Air, thermo & humiditymeter | TM05 | Zigbee | Yes | € 9,- | No |
-| 00 | AQara| ? | Air, thermo & humiditymeter | TM06 | Zigbee | Yes | € 9,- | No |
-| 00 | AQara| ? | Air, thermo & humiditymeter | TM07 | Zigbee | Yes | € 9,- | No |
+| 00 | AQara| ? | Air, thermo & humidity | TM04 | Zigbee | Yes | € 9,- | No |
+| 00 | AQara| ? | Air, thermo & humidity | TM05 | Zigbee | Yes | € 9,- | No |
+| 00 | AQara| ? | Air, thermo & humidity | TM06 | Zigbee | Yes | € 9,- | No |
+| 00 | AQara| ? | Air, thermo & humidity | TM07 | Zigbee | Yes | € 9,- | No |
 | 00 | Roborock | S5 Max | Vacuum & mop robot | VC01 | Zigbee | Yes | € 333,- | No |
 | 00 | Tuya | HY368 | Radiator Actuator | RA01 | Zigbee | Yes | € 25,- | No |
 | 00 | Tuya | HY368 | Radiator Actuator | RA02 | Zigbee | Yes | € 25,- | No |
