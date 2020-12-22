@@ -68,6 +68,8 @@
 | 00 | XIAOMI | CGG1 | Thermo & Hygrometer | TM01 | Bluetooth | Yes | € 15,- | No |
 | 00 | XIAOMI | CGG1 | Thermo & Hygrometer | TM02 | Bluetooth | Yes | € 15,- | No |
 | 00 | XIAOMI | CGG1 | Thermo & Hygrometer | TM03 | Bluetooth | Yes | € 15,- | No |
+| 00 | Tuya | TS0201 | Thermo & Hygrometer | TM04 | Zigbee | Yes | € 15,- | No |
+| 00 | Tuya | TS0201 | Thermo & Hygrometer | TM05 | Zigbee | Yes | € 15,- | No |
 | 00 | AQara| ? | Air, thermo & humidity | TM04 | Zigbee | Yes | € 9,- | No |
 | 00 | AQara| ? | Air, thermo & humidity | TM05 | Zigbee | Yes | € 9,- | No |
 | 00 | AQara| ? | Air, thermo & humidity | TM06 | Zigbee | Yes | € 9,- | No |
