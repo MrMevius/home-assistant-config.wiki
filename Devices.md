@@ -81,6 +81,7 @@
 | 00 | Tuya | HY368 | Radiator Actuator | RA04 | Zigbee | Yes | € 25,- | No |
 | 00 | Tuya | HY368 | Radiator Actuator | RA05 | Zigbee | Yes | € 25,- | No |
 | 00 | Tuya | HY368 | Radiator Actuator | RA06 | Zigbee | Yes | € 25,- | No |
+| 00 | Zemismart | ZW-EU-01 | Tuya Smart light relay | t.b.a. | Zigbee | Yes | € 17,- | No |
 # Infrastructure
 | # | Brand | Model | Device | Device name | Protocol | Purchased | Price | Labeled | 
 | :---: | --- | --- | --- | --- | --- | --- | --- | --- |
